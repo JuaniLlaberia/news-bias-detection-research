@@ -1,0 +1,13 @@
+pandas
+matplotlib
+numpy
+seaborn
+datasets
+torch
+transformers
+xgboost
+sklearn
+sentence_transformers
+langchain_text_splitters
+optuna
+evaluate
